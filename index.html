@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uzofin</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="./css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./js/jquery.min.js"></script>
+    <script src="./js/owl.carousel.min.js"></script>
+    <script src="./js/gsap.min.js"></script>
+    <script src="./js/ScrollTrigger.min.js"></script>
+    <script src="./js/script.js"></script>
+
+</head>
+
+<body>
+    <section class="relative w-full min-h-screen bg-black overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center opacity-90 z-0"
+            style="background-image: url('./images/hero-bg.png');"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black/40 to-black/80"></div>
+        <header class="relative  w-full bg-black/60">
+            <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-4">
+                <a href="#"><img src="./images/logo.png" alt="logo" /></a>
+                <nav class="hidden md:block">
+                    <ul class="flex items-center space-x-8 text-[#A4A6AF]">
+                        <li>
+                            <a href="#" class="hover:text-white font-semibold text-base">AI Banking</a>
+                        </li>
+                        <li class="relative group">
+                            <a href="#" class="hover:text-white flex items-center gap-1">
+                                Payments
+                                <span class="transition-transform duration-200  text-sm"><i class="fa fa-angle-down"
+                                        aria-hidden="true"></i></span>
+                            </a>
+                        </li>
+                        <li class="relative group">
+                            <a href="#" class="hover:text-white flex items-center gap-1">
+                                Payouts
+                                <span class="transition-transform duration-200  text-sm"><i class="fa fa-angle-down"
+                                        aria-hidden="true"></i></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="hover:text-white">Support</a>
+                        </li>
+                    </ul>
+                </nav>
+                <button class="group relative rounded-[36px] h-[50px] text-white font-normal px-6 py-4 flex items-center gap-2 bg-gradient-to-r from-[#8C01FA] to-[#000000]
+                transition-all duration-300 before:absolute before:inset-0 before:rounded-[36px] before:p-[1px] before:bg-gradient-to-r before:from-[#440178] before:to-[#8C01FA]
+                before:-z-10 hover:from-[#8C01FA] hover:to-[#8C01FA]">
+                    START BUILDING
+                    <span class="transform transition-all duration-300 group-hover:translate-x-1">
+                        <i class="fa fa-arrow-right text-xs" aria-hidden="true"></i>
+                    </span>
+                </button>
+            </div>
+        </header>
+        <div class="hero-section relative z-20 max-w-7xl mx-auto text-center px-6 pt-24 md:pt-36">
+            <h2 class="hero-title text-4xl md:text-5xl text-white leading-tight">
+                AI-powered <span class="text-blue-400">Banking & Payment <span class="bg-clip-text text-transparent"
+                        style="color: #AB5EFF">Solutions</span></span> <br />
+                built for Modern Businesses
+            </h2>
+            <p class=" hero-desc text-white/80 mt-5 md:text-lg">
+                UzOfin brings intelligent automation, real-time payments, and seamless financial
+                <span class="block">operations together so you can scale without friction.</span>
+            </p>
+            <div class="hero-buttons flex justify-center gap-4 mt-10">
+                <button class="group relative rounded-[36px] h-[52px] text-white font-normal px-6 py-4 flex items-center gap-2 bg-gradient-to-r from-[#8C01FA] to-[#000000]
+                transition-all duration-300 before:absolute before:inset-0 before:rounded-[36px] before:p-[1px] before:bg-gradient-to-r before:from-[#440178] before:to-[#8C01FA]
+                before:-z-10 hover:from-[#8C01FA] hover:to-[#8C01FA]">
+                    START BUILDING
+                    <span class="transform transition-all duration-300 group-hover:translate-x-1">
+                        <i class="fa fa-arrow-right text-xs" aria-hidden="true"></i>
+                    </span>
+                </button>
+                <button class="group button-readdoc relative rounded-[36px] uppercase h-[52px] text-white font-normal px-6 py-4 flex items-center  bg-gradient-to-r from-[#000000] to-[#000000]
+                transition-all duration-300 before:absolute before:inset-0 before:rounded-[36px] before:p-[1px] before:bg-gradient-to-r before:from-[#BA9CFF] before:to-[#300056]
+                before:-z-10 hover:from-[#000000] hover:to-[#000000]">
+                    Read Docs
+                    <span class="transform transition-all pl-2 duration-300 group-hover:translate-x-1">
+                        <i class="fa fa-arrow-right text-xs" aria-hidden="true"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="py-16 w-full">
+        <h2 class="text-center text-sm md:text-base font-medium text-[#37CCF7] tracking-wide mb-12">
+            POWERING TOOLS AND INTEGRATION FOR COMPANIES AROUND THE WORLD
+        </h2>
+        <ul class="flex flex-wrap justify-center items-center gap-10 px-6">
+            <li><a href="javascript: void(0)"><img src="./images/partner-1.png" alt="partner-1"
+                        class="h-6 md:h-8 object-contain" /></a>
+            </li>
+            <li><a href="javascript: void(0)"><img src="./images/partner-2.png" alt="partner-2"
+                        class="h-6 md:h-8 object-contain" /></a>
+            </li>
+            <li><a href="javascript: void(0)"><img src="./images/partner-3.png" alt="partner-3"
+                        class="h-6 md:h-8 object-contain" /></a>
+            </li>
+            <li><a href="javascript: void(0)"><img src="./images/partner-4.png" alt="partner-4"
+                        class="h-6 md:h-8 object-contain" /></a>
+            </li>
+            <li><a href="javascript: void(0)"><img src="./images/partner-5.png" alt="partner-5"
+                        class="h-6 md:h-8 object-contain" /></a>
+            </li>
+            <li><a href="javascript: void(0)"><img src="./images/partner-6.png" alt="partner-6"
+                        class="h-6 md:h-8 object-contain" /></a>
+            </li>
+            <li><a href="javascript: void(0)"><img src="./images/partner-7.png" alt="partner-7"
+                        class="h-6 md:h-8 object-contain" /></a>
+            </li>
+        </ul>
+    </section>
+    <section class="relative min-h-screen bg-black text-white px-6 py-20 overflow-hidden"
+        style="background-image: url('./images/bg-2.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+            <div class="space-y-6">
+                <h2 class="text-[38px] text-[#ffffff] font-normal">
+                    Your Business Pays Are Now <br /> Faster and Secure
+                </h2>
+                <img src="./images/spring-img.png" alt="spring-img" class="w-72 md:w-96 mx-auto md:mx-0" />
+            </div>
+            <div class="translate-y-10">
+                <div class="space-y-8 -mt-[50px]">
+                    <div class="space-y-2">
+                        <h3 class=" text-[101px] text-[#8C01FA] leading-[100px]">
+                            11.5M+</h3>
+                        <p class="text-[#C4C4C4]text-base">Processed monthly transactions</p>
+                    </div>
+                    <div class="space-y-2 mt-15">
+                        <h3 class="font-normal text-[101px] text-[#0047FF] leading-[100px]">99.9%</h3>
+                        <p class="text-[#C4C4C4] text-base">Guaranteed uptime</p>
+                    </div>
+                    <div class="space-y-2 mt-15">
+                        <h3 class="font-normal text-[101px] text-[#025B8C] leading-[100px]">70% Faster</h3>
+                        <p class="text-[#C4C4C4] text-base">Optimized transaction routing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="relative text-white px-8 py-1">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-0">
+            <div class="space-y-6">
+                <h2 class="text-4xl md:text-5xl font-semibold leading-tight">
+                    Our Intelligent <br /> Financial Suite
+                </h2>
+                <p class="text-base mt-5 text-lg relative pl-3">
+                    <span class="before:content-['•'] before:text-[#1FCFF1] before:absolute before:left-0 before:top-0">
+                        Tools That Accelerate Every Step Of Your <br> Financial Workflow.
+                    </span>
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-12">
+                    <div class="space-y-1">
+                        <h3 class="text-[28px] font-normal text-white flex items-center gap-3 before:content-[''] before:block before:w-[2px] before:h-6 
+            before:bg-white/50">AI Banking</h3>
+                        <p class="text-[17px] text-[#C4C4C4] font-normal">
+                            Smart, automated digital banking for businesses.
+                            Instant onboarding, intelligent insights, and real-time
+                            account operations.
+                        </p>
+                        <p class="text-white text-sm font-semibold mt-1 relative">
+                            <span
+                                class="pl-4 text-[20px] before:content-['•'] before:text-[#1FCFF1] before:absolute before:left-0 before:top-0"><span
+                                    class="text-[28px]">3,969</span></span>
+                            <br><span class="text-[#C4C4C4] font-normal text-[16px]">TRANSACTIONS PER
+                                SECOND</span>
+                        </p>
+                    </div>
+                    <div class="space-y-1">
+                        <h3
+                            class="text-[28px] font-normal text-white flex items-center gap-3 before:content-[''] before:block before:w-[2px] before:h-6 before:bg-white/50">
+                            Payouts
+                        </h3>
+                        <p class="text-[#C4C4C4] text-[18px] font-normal">
+                            Bulk, automated payouts built for high-volume
+                            businesses. Reliable, trackable, lightning-fast disbursements.
+                        </p>
+                        <p class="text-white text-sm font-semibold mt-1 relative">
+                            <span
+                                class="pl-4 text-[20px] before:content-['•'] before:text-[#1FCFF1] before:absolute before:left-0 before:top-0">
+                            </span>
+                            <span class="text-[28px]">163,077,581,394</span>
+                            <br>
+                            <span class="text-[#C4C4C4] font-normal text-[16px]">TOTAL TRANSACTIONS</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="space-y-12">
+                    <div class="space-y-1">
+                        <h3
+                            class="text-[28px] font-normal -mt-[50px] text-white flex items-center gap-3 before:content-[''] before:block before:w-[2px] before:h-6 before:bg-white/50">
+                            Payments</h3>
+                        <p class="text-[18px] text-[#C4C4C4]">
+                            Fast, secure, and scalable payment infrastructure.
+                            Send and receive money globally with ease.
+                        </p>
+                        <p class="text-white text-sm font-semibold mt-1 relative">
+                            <span
+                                class="pl-4 text-[20px] before:content-['•'] before:text-[#1FCFF1] before:absolute before:left-0 before:top-0">
+                            </span>
+                            <span class="text-[25px]">1,675</span> <br>
+                            <span class="text-[#C4C4C4] font-normal text-[16px]">VALIDATOR NODES</span>
+                        </p>
+                    </div>
+                    <div class="space-y-1">
+                        <h3 class="text-[25px] font-normal text-white flex items-center gap-3 before:content-[''] before:block before:w-[2px] before:h-6 
+            before:bg-white/50">Merchant Onboarding</h3>
+                        <p class="text-[18px] ">
+                            Frictionless onboarding for merchants at any scale.
+                            Automated KYC, verification, and risk assessments—
+                            done in minutes.
+                        </p>
+                        <p class="text-[28px] font-normal text-[#ffffff] mt-1">
+                            100% <br><span class="text-[#C4C4C4] text-[16px]">ON-TIME MERCHANT ONBOARD</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-black text-white py-10 px-6">
+        <div class="text-center max-w-6xl mx-auto mb-14">
+            <h2 class="text-7xl font-normal text-[100px] mb-10"> Why
+                <span class="bg-[linear-gradient(78.75deg,#714DFF_0%,#9C83FF_59.62%,#E151FF_77.97%)] 
+               bg-clip-text text-transparent font-semibold">UzoFin? </span>
+            </h2>
+            <p class="text-[#909DAC] mt-4">
+                Discover endless creativity with PromptVerse. Generate diverse content effortlessly using prompts.
+                Stay updated with real-time trends, automate tasks, and extract insights from any document or URL.
+                All within a sleek, futuristic design. Create more, effortlessly.
+            </p>
+        </div>
+    </section>
+    <section>
+        <div id="carousel-forward-1" class="owl-carousel mb-10">
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">Dashboard
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Unified Dashboard Manage banking, payments, and merchants in
+                    one place.</p>
+            </div>
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">AI-Driven Decisions
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Automate approvals, verification, and operations.</p>
+            </div>
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">Developer-Friendly APIs
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Build, integrate, and launch faster.</p>
+            </div>
+        </div>
+
+        <div id="carousel-reverse-1" class="owl-carousel mb-10">
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">Dashboard
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Unified Dashboard Manage banking, payments, and merchants in
+                    one place.</p>
+            </div>
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">AI-Driven Decisions
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Automate approvals, verification, and operations.</p>
+            </div>
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">Developer-Friendly APIs
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Build, integrate, and launch faster.</p>
+            </div>
+        </div>
+
+        <div id="carousel-forward-2" class="owl-carousel">
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">Dashboard
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Unified Dashboard Manage banking, payments, and merchants in
+                    one place.</p>
+            </div>
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">AI-Driven Decisions
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Automate approvals, verification, and operations.</p>
+            </div>
+            <div class="bg-gray-[#0E0E0E] border border-white/10 p-5 rounded-xl min-h-[120px]">
+                <h4 class="font-normal text-[20px]">Developer-Friendly APIs
+                    <span class="arrow-top"><i class="fa fa-arrow-right text-xs" aria-hidden="true"></i></span>
+                </h4>
+                <p class="text-[#006BF1] text-[20px]">Build, integrate, and launch faster.</p>
+            </div>
+        </div>
+    </section>
+    <section
+        class="relative w-full min-h-screen bg-black flex flex-col items-center justify-center text-center px-6 overflow-hidden">
+        <img src="./images/star-building.png" alt="start-building"
+            class="absolute inset-0 w-full h-full object-cover opacity-60 pointer-events-none select-none" />
+        <h1 class="w-full text-white text-4xl text-[80px] md:text-[80px] font-normal leading-tight opacity-0 translate-y-10"
+            id="title">
+            Build Faster with Our Powerful API’ </h1>
+        <p id="subtitle"
+            class="text-gray-300 text-[#909DAC] text-[20px] mt-4 text-lg md:text-3xl opacity-0 translate-y-10">
+            Plug into secure, developer-friendly financial API’s and launch in days—not months.
+        </p>
+        <button class="group relative rounded-[36px] mt-10 text-white font-normal px-6 py-4 flex items-center gap-2 bg-gradient-to-r from-[#8C01FA] to-[#000000]
+                transition-all duration-300 before:absolute before:inset-0 before:rounded-[36px] before:p-[1px] before:bg-gradient-to-r before:from-[#440178] before:to-[#8C01FA]
+                before:-z-10 hover:from-[#8C01FA] hover:to-[#8C01FA]">
+            START BUILDING
+            <span class="transform transition-all duration-300 group-hover:translate-x-1">
+                <i class="fa fa-arrow-right text-xs" aria-hidden="true"></i>
+            </span>
+        </button>
+    </section>
+    <section class="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-[450px_1fr] gap-1">
+        <div class="space-y-5">
+            <p class="font-normal text-[#37CCF7] text-[36px]">24/7 Support</p>
+            <h1 class="font-normal leading-[90%] text-[96px] font-bold">Industry<br />Standard</h1>
+            <ul class="space-y-3 text-gray-300 tick-alt">
+                <li> Modern & Clean Design</li>
+                <li> Scalable & Maintainable</li>
+                <li> Easy integration</li>
+                <li> Step-by-step guide</li>
+                <li> Global-based solutions</li>
+            </ul>
+            <button class="group  uppercase rounded-[36px] h-[52px] gap-2 text-white font-normal px-6 py-4 mt-8 relative flex items-center gap-2 bg-gradient-to-r from-[#8C01FA] to-[#000000]
+                transition-all duration-300 before:absolute before:inset-0 before:rounded-[36px] before:p-[1px] before:bg-gradient-to-r before:from-[#440178] before:to-[#8C01FA]
+                before:-z-10 hover:from-[#8C01FA] hover:to-[#8C01FA]">
+                Get Started
+                <span class="transform transition-all duration-300 group-hover:translate-x-1">
+                    <i class="fa fa-arrow-right text-xs" aria-hidden="true"></i>
+                </span>
+            </button>
+        </div>
+        <section class="relative w-full max-w-6xl mx-auto py-5">
+            <img src="./images/desktop.png" class="w-full pointer-events-none select-none" />
+            <div class="absolute top-[4.8%] left-1/2 -translate-x-1/2 w-[78%]">
+                <div class="flex justify-start gap-3 mb-4 pl-4 absolute bottom-[-50px]">
+                    <button id="prev"
+                        class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-md hover:bg-white/30 transition">
+                        <span class="text-white text-xl mt-[-5px]"> <i class="fa fa-arrow-left text-xs"
+                                aria-hidden="true"></i></span>
+                    </button>
+                    <button id="next"
+                        class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-md hover:bg-white/30 transition">
+                        <span class="text-white text-xl mt-[-5px]"> <i class="fa fa-arrow-right text-xs"
+                                aria-hidden="true"></i></span>
+                    </button>
+                </div>
+                <div class="owl-carousel laptop-slider">
+                    <div class="px-3">
+                        <div class="cardbox relative rounded-xl p-[2px] gradient-border hover:glow transition-all">
+                            <div class="bg-[#0c001f] rounded-xl overflow-hidden">
+                                <img src="./images/digital-payment.png" class="rounded-xl">
+                                <p class="py-3 text-center text-white font-medium">Digital Payments</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-3">
+                        <div class="cardbox relative rounded-xl p-[2px] gradient-border hover:glow transition-all">
+                            <div class="bg-[#0c001f] rounded-xl overflow-hidden">
+                                <img src="./images/neo-bank.png" class="rounded-xl">
+                                <p class="py-3 text-center text-white font-medium">Neo Bank</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-3">
+                        <div class="cardbox relative rounded-xl p-[2px] gradient-border hover:glow transition-all">
+                            <div class="bg-[#0c001f] rounded-xl overflow-hidden">
+                                <img src="./images/ai-power.png" class="rounded-xl">
+                                <p class="py-3 text-center text-white font-medium">AI-Powered</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-3">
+                        <div class="cardbox relative rounded-xl p-[2px] gradient-border hover:glow transition-all">
+                            <div class="bg-[#0c001f] rounded-xl overflow-hidden">
+                                <img src="./images/insurance.png" class="rounded-xl">
+                                <p class="py-3 text-center text-white font-medium">Insurance</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+    <section
+        class="w-full min-h-screen flex flex-col items-center justify-center text-center px-6 bg-cover bg-center bg-no-repeat"
+        style="background-image: url('./images/future-bg.png');">
+        <h1 class="text-white text-4xl md:text-6xl lg:text-7xl font-semibold leading-tight max-w-4xl">
+            The future of your<br />
+            industry
+            <span
+                class="bg-[linear-gradient(78.75deg,#714DFF_0%,#9C83FF_31.28%,#E151FF_77.97%,#FFF759_95.64%)] bg-clip-text text-transparent">
+                starts here
+            </span>
+        </h1>
+        <div class="mt-10 flex gap-4 flex-wrap justify-center">
+            <button class="group  uppercase rounded-[36px] h-[52px] gap-2 text-white font-normal px-6 py-4 relative flex items-center gap-2 bg-gradient-to-r from-[#8C01FA] to-[#000000]
+                transition-all duration-300 before:absolute before:inset-0 before:rounded-[36px] before:p-[1px] before:bg-gradient-to-r before:from-[#440178] before:to-[#8C01FA]
+                before:-z-10 hover:from-[#8C01FA] hover:to-[#8C01FA]">
+                Book a Demo
+                <span class="transform transition-all duration-300 group-hover:translate-x-1">
+                    <i class="fa fa-arrow-right text-xs" aria-hidden="true"></i>
+                </span>
+            </button>
+            <button class="group relative button-readdoc rounded-[36px] h-[52px] uppercase text-white font-normal px-6 py-4 flex items-center  bg-gradient-to-r from-[#000000] to-[#000000]
+                transition-all duration-300 before:absolute before:inset-0 before:rounded-[36px] before:p-[1px] before:bg-gradient-to-r before:from-[#BA9CFF] before:to-[#300056]
+                before:-z-10 hover:from-[#000000] hover:to-[#000000]">
+                Build AI
+                <span class="transform transition-all duration-300 pl-2 group-hover:translate-x-1">
+                    <i class="fa fa-arrow-right text-xs" aria-hidden="true"></i>
+                </span>
+            </button>
+        </div>
+    </section>
+    <footer class="pt-14 pb-6 px-6 md:px-20 bg-black text-white">
+        <div class="border-t border-gray-700 mb-10"></div>
+        <div class="flex flex-col md:flex-row justify-between gap-12">
+            <div class="max-w-sm">
+                <img src="./images/logo.png" alt="footer-logo" class="h-10 mb-4">
+                <p class="text-white/70 text-base tracking-wide mb-6">
+                    Experience the new age of payments with UzoFin and explore new growth opportunities to reach
+                    greater heights
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-16 md:gap-24">
+                <div>
+                    <h3 class="text-xs tracking-wider text-blue-300 mb-4 font-medium">PRODUCTS</h3>
+                    <ul class="space-y-2 text-sm text-white/70">
+                        <li><a href="#" class="hover:text-white">AI Banking</a></li>
+                        <li><a href="#" class="hover:text-white">Payment</a></li>
+                        <li><a href="#" class="hover:text-white">Payout</a></li>
+                        <li><a href="#" class="hover:text-white">Merchant Onboarding</a></li>
+                        <li><a href="#" class="hover:text-white">FRM</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xs tracking-wider text-blue-300 mb-4 font-medium">COMPANY</h3>
+                    <ul class="space-y-2 text-sm text-white/70">
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xs tracking-wider text-blue-300 mb-4 font-medium">LEGAL</h3>
+                    <ul class="space-y-2 text-sm text-white/70">
+                        <li><a href="#" class="hover:text-white">Cookie Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xs tracking-wider text-blue-300 mb-4 font-medium">SOCIAL</h3>
+                    <ul class="space-y-3 text-sm text-white/70">
+                        <li class="flex items-center space-x-3">
+                            <span class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center">
+                                <img src="./images/linkedin.png" alt="linkedin" class="h-4">
+                            </span>
+                            <a href="#" class="hover:text-white">/uzofin</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center">
+                                <img src="./images/twitter.png" alt="twitter" class="h-4">
+                            </span>
+                            <a href="#" class="hover:text-white">/uzofin</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center">
+                                <img src="./images/instagram.png" alt="instagramm" class="h-4">
+                            </span>
+                            <a href="#" class="hover:text-white">/uzofin</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center">
+                                <img src="./images/facebook.png" alt="facebook" class="h-4">
+                            </span>
+                            <a href="#" class="hover:text-white">/uzofin</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        <div class="mt-12 border-t border-white/10 pt-4 text-xs flex justify-between text-white/60">
+            <p>Copyright © 2025 UzoFin. All rights reserved</p>
+            <p>India (EN)</p>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.to("#title", {
+            opacity: 1,
+            y: 0,
+            duration: 1.2,
+            ease: "power3.out",
+            scrollTrigger: {
+                trigger: "#title",
+                start: "top 80%",
+            }
+        });
+
+        gsap.to("#subtitle", {
+            opacity: 1,
+            y: 0,
+            duration: 1.3,
+            delay: .2,
+            ease: "power3.out",
+            scrollTrigger: {
+                trigger: "#subtitle",
+                start: "top 85%",
+            }
+        });
+
+        gsap.to("#btn", {
+            opacity: 1,
+            y: 0,
+            duration: 1.4,
+            delay: .4,
+            ease: "power3.out",
+            scrollTrigger: {
+                trigger: "#btn",
+                start: "top 90%",
+            }
+        });
+
+        gsap.registerPlugin(ScrollTrigger);
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: ".hero-section",
+                start: "top 80%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        tl.from(".hero-title", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power3.out"
+        })
+            .from(".hero-desc", {
+                y: 40,
+                opacity: 0,
+                duration: 0.7,
+                ease: "power3.out"
+            }, "-=0.4")
+    </script>
+</body>
+
+</html>

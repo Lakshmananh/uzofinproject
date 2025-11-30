@@ -1,0 +1,116 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background-color: #000;
+      color: #fff;
+      font-size: normal;
+      font-weight: 400;
+    }
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-black {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.button-readdoc {
+    border: 1px solid #ba9cff;
+}
+
+.tick-alt li{
+    position: relative;
+    padding-left: 50px;
+    margin: 20px 0px;
+}
+
+.tick-alt li::before{
+    position: absolute;
+    content: url(../images/task-alt.png);
+    left: 0;
+}
+.gradient-border {
+    background: linear-gradient(120deg, #8C01FA, #19FB9B);
+}
+
+.glow {
+    box-shadow: 0 0 25px rgba(140, 1, 250, 0.6);
+    transform: scale(1.03);
+}
+
+.laptop-slider .owl-stage-outer {
+    padding: 20px 0;
+}
+
+.laptop-slider {
+    margin-top: 100px;
+}
+.laptop-slider .owl-item {
+    transition: 0.4s ease;
+}
+.laptop-slider .owl-item.center {
+    transform: scale(1.08);
+}
+.owl-carousel.owl-rtl {
+    text-align: left;
+}
+
+.arrow-top{
+    right: 30px;
+    position: absolute;
+    top: 30;
+    transform: rotate(305deg);
+}
+
+#next, #prev {
+    background-color: #2A003B;
+}
+
+@media (min-width: 20em) and (max-width: 48em) {
+    .laptop-slider {
+        margin-top: 0px;
+    }
+}
+@media (min-width: 48em) and (max-width: 63em) {
+    .laptop-slider {
+        margin-top: 0px;
+    }
+}
+@media (min-width: 64em) and (max-width: 68em) {
+     .laptop-slider {
+        margin-top: 50px;
+    }
+}
